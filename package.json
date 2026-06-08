@@ -1,0 +1,17 @@
+{
+  "name": "restful-booker-qa",
+  "version": "1.0.0",
+  "description": "QA Tech Challenge - Restful Booker API & UI Test Suite",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test:report": "playwright test --reporter=html",
+    "report:open": "playwright show-report playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
